@@ -1,0 +1,6 @@
+numpy
+librosa
+soundfile
+scikit-learn
+joblib
+moviepy
